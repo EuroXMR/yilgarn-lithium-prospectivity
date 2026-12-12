@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this model or its outputs, please cite it as below."
+title: "Where's the next pegmatite? An open lithium prospectivity model for the southern Yilgarn Craton, Western Australia"
+version: 1.0.0
+date-released: 2026-12-12
+authors:
+  - family-names: Puig
+    given-names: Santiago
+    affiliation: PolarVector
+url: "https://polarvector.uk/research/lithium/"
+license: MIT
