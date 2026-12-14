@@ -1,6 +1,6 @@
 # Where's the next pegmatite? An open lithium prospectivity model for the southern Yilgarn Craton, Western Australia
 
-**Santiago Puig · PolarVector Research · Version 1.0.0 · December 2026** · Live map: https://polarvector.uk/research/lithium/
+**Santiago Puig · PolarVector Research · Version 1.0.0 · December 2026** · Live map: https://polarvector.uk/research/lithium/ · Code: https://github.com/EuroXMR/yilgarn-lithium-prospectivity
 
 ## Abstract
 
